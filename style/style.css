@@ -1,0 +1,530 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+
+* {
+    font-family: 'Inter', sans-serif;
+}
+
+#hero {
+    background-color: #FF6B81;
+    color: white;
+    min-height: 100vh;
+}
+
+.navbar-nav {
+    gap: 25px;
+}
+
+
+.navbar {
+    transition: background-color 0.3s ease, padding 0.3s ease, box-shadow 0.3s ease;
+}
+
+.navbar-scrolled {
+    background-color: white !important;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+}
+
+.navbar-scrolled .nav-link {
+    color: #333 !important;
+}
+
+.navbar-scrolled .nav-link:hover {
+    color: #FF6B81 !important;
+}
+
+.navbar-scrolled .navbar-brand img {
+    filter: invert(57%) sepia(13%) saturate(3000%) hue-rotate(305deg) brightness(101%) contrast(101%);
+}
+
+.navbar-scrolled .navbar-toggler-icon {
+    filter: invert(1) !important;
+}
+
+.login-btn:hover {
+    color: #FF6B81;
+    background-color: white;
+}
+
+.signup-btn {
+    background-color: white;
+    border-color: white;
+    color: #FF6B81;
+}
+.signup-btn:hover {
+    background-color: rgb(8, 24, 40);
+    color: white;
+    border-color: rgb(8, 24, 40);
+    
+}
+
+.navbar-scrolled .login-btn {
+    color: #333;
+    border-color: #333;
+}
+
+.navbar-scrolled .login-btn:hover {
+    background-color: #FF6B81;
+    color: white;
+    border-color: #FF6B81;
+}
+
+
+.get-started {
+    padding: 12px 30px !important;
+}
+
+.hero-area {
+    padding: 10vh 0;
+}
+
+.hero-content p {
+    font-size: 15px;
+}
+
+.hero-heading {
+    font-size: 38px;
+    font-weight: 800;
+    line-height: 50px;
+    color: #fff;
+    text-shadow: 0px 3px 8px #00000017;
+    text-transform: capitalize;
+}
+
+.ctr button {
+    display: flex;
+    align-items: center;
+    font-size: 15px;
+    font-weight: 600;
+    padding: 10px 30px;
+    border-radius: 7px !important;
+    gap: 10px;
+    transition: all 0.3s ease;
+}
+
+
+.ctr button:first-child {
+    background-color: white;
+    color: #FF6B81;
+    border: 2px solid #ffffff;
+}
+
+.ctr button:first-child:hover {
+    background-color: #000000;
+    color: white;
+    border-color: black;
+}
+
+.ctr button:first-child svg {
+    stroke: #FF6B81;
+    stroke-width: 1;
+    fill: none;
+    width: 25px;
+    height: auto;
+    transition: all 0.3s ease;
+}
+
+.ctr button:first-child:hover svg {
+    stroke: white;
+}
+
+.ctr button:nth-child(2) {
+    background-color: #FF6B81;
+    color: #ffffff;
+    border: 2px solid white;
+}
+
+.ctr button:nth-child(2):hover {
+    background-color: white;
+    color: #FF6B81;
+}
+
+.play-store-btn svg {
+    stroke: white;
+    stroke-width: 1;
+    fill: none;
+    width: 25px;
+    height: auto;
+    transition: all 0.3s ease;
+}
+
+.play-store-btn:hover svg {
+    stroke: #FF6B81;
+}
+
+#features {
+    background-color: #f9f9f9;
+}
+
+.features-area {
+    padding-top: 100px;
+    padding-bottom: 100px;
+}
+
+.features-area h5 {
+    color: #FF6B81;
+}
+
+.feature-card {
+    padding: 30px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 10px;
+    border: 1px solid #eee;
+    text-align: left;
+    height: 100%;
+    transition: all 0.3s ease;
+}
+
+.feature-card:hover {
+    box-shadow: 0px 10px 30px rgba(0, 0, 0, 0.08);
+    transform: translateY(-5px);
+}
+
+.card-icon {
+    display: flex;
+    margin-bottom: 20px;
+    align-items: center;
+    justify-content: center;
+    width: 60px;
+    height: 60px;
+    background-color: #FF6B81;
+    border: none;
+    border-radius: 7px;
+    color: #fff;
+    box-shadow: 0px 4px 6px #0000002a;
+}
+
+.card-icon i {
+    font-size: 20px;
+}
+
+.feature-card h3 {
+    font-size: 18px;
+    font-weight: 500;
+}
+
+.feature-card p {
+    font-size: 15px;
+    line-height: 22px;
+    margin-bottom: 0;
+    text-align: left;
+}
+
+#achievements {
+    background-color: #FF6B81;
+    color: white;
+    padding: 130px 0;
+}
+
+.achievements-content h2 {
+    font-size: 2.1875rem;
+    font-weight: 700;
+}
+
+.achievements-content p {
+    font-size: 16px;
+    margin-bottom: 60px;
+    opacity: 0.9;
+}
+
+.satisfaction h3, .happyusers h3, .downloads h3 {
+    font-weight: 800;
+}
+
+.figures p {
+    font-size: 16px;
+    font-weight: 500;
+    margin-bottom: 0;
+}
+
+.pricing {
+    padding: 100px 0;
+    background-color: #f9f9f9;
+}
+
+.section-title {
+    margin-bottom: 60px;
+}
+
+.section-title h3 {
+    color: #FF6B81;
+    font-size: 15px;
+    font-weight: 600;
+    margin-bottom: 15px;
+}
+
+.section-title h2 {
+    font-size: 38px;
+    font-weight: 800;
+    margin-bottom: 20px;
+}
+
+.pricing .card {
+    border: 1px solid #eee;
+    border-radius: 10px;
+    transition: all 0.3s ease;
+}
+
+.pricing .card:hover {
+    box-shadow: 0px 10px 30px rgba(0, 0, 0, 0.08);
+    transform: translateY(-5px);
+}
+
+.pricing-card-head {
+    padding: 1.5rem;
+}
+
+.pricing-card-head p {
+    font-size: 14px;
+}
+
+.pricing-card-head h4 {
+    font-size: 14px;
+}
+
+.pricing-card-head button {
+    margin: 0;
+    padding: 0.75rem 0;
+    font-size: 0.8125rem;
+    font-weight: 600;
+    border: none;
+    background-color: rgb(8, 24, 40);
+}
+
+.pricing-card-head button:hover {
+    border: none;
+    background-color: #FF6B81;
+}
+
+.pricing-card-footer {
+    padding: 1.5rem;
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.pricing-card-footer h4 {
+    font-size: 0.8125rem;
+    text-transform: uppercase;
+}
+
+.pricing-card-footer ul li {
+    font-size: 0.9rem;
+}
+
+.pricing-card-footer ul li i {
+    color: #FF6B81;
+    font-size: 1.05rem;
+    margin-right: 0.35rem;
+}
+
+#purchase {
+    background-color: #FF6B81;
+    padding: 100px 0;
+}
+
+.purchase-content h2 {
+    color: white;
+    font-size: 38px;
+    font-weight: 800;
+    margin-bottom: 20px;
+}
+
+.purchase-content p {
+    color: white;
+    font-size: 16px;
+    margin-bottom: 30px;
+    opacity: 0.9;
+}
+
+.purchase-content .btn {
+    background-color: white;
+    color: #FF6B81;
+    padding: 12px 35px;
+    border-radius: 7px;
+    font-weight: 600;
+    border: none;
+    transition: all 0.3s ease;
+}
+
+.purchase-content .btn:hover {
+    background-color: black;
+    color: white;
+    box-shadow: 0px 10px 20px rgba(0, 0, 0, 0.1);
+}
+
+#footer {
+    background-color: rgb(8, 24, 40);
+    color: white;
+    padding: 6rem 0;
+}
+
+.credits {
+    font-size: 0.875rem;
+    color: rgb(210, 214, 220);
+}
+
+.credits p {
+    line-height: 1.5rem;
+}
+
+.handles a {
+    text-decoration: none;
+    color: rgb(210, 214, 220);
+    font-size: 1.2rem;
+    transition: all 0.4s ease;
+}
+
+.handles a:hover {
+    color: #FF6B81;
+
+}
+
+.owner p a {
+    text-decoration: none;
+    color: rgb(210, 214, 220);
+    transition: all 0.4s ease;
+}
+
+.owner p a:hover {
+    color: #FF6B81;
+}
+
+.links {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.links h3 {
+    color: rgb(210, 214, 220);
+    font-size: 1.125rem;
+    font-weight: 600;
+    line-height: 22px;
+}
+
+.links ul {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.links ul li {
+    font-size: 0.9375rem;
+    font-weight: 400;
+}
+
+.links ul li a {
+    color: white;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.links ul li a:hover {
+    color: #FF6B81;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+.scrolltotop {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    width: 50px;
+    height: 50px;
+    background-color: #FF6B81;
+    border-radius: 10%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    z-index: 999;
+    transition: all 0.3s ease;
+    box-shadow: 0 0 10px 1px rgb(8, 24, 40);
+}
+
+.scrolltotop:hover {
+    background-color: rgb(8, 24, 40);
+    bottom: 25px;
+}
+
+.scroll-btn {
+    text-decoration: none;
+    color: white;
+    font-size: 1.5rem;
+}
+
+/* Mobile Optimization */
+@media (max-width: 991px) {
+    .hero-content {
+        align-items: center !important;
+        text-align: center !important;
+    }
+
+    .hero-heading {
+        margin-top: 2rem;
+        text-align: center;
+        font-size: 2.5rem;
+    }
+
+    .ctr {
+        justify-content: center !important;
+        flex-direction: column;
+        width: 100%;
+    }
+
+    .ctr button {
+        justify-content: center;
+    }
+
+    .hero-img {
+        margin-top: 3rem;
+        text-align: center;
+    }
+
+    .credits {
+        align-items: center;
+    }
+
+    .credits p {
+        text-align: center;
+    }
+
+    .links {
+        flex-direction: column;
+        padding-top: 2rem;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .links h3 {
+        text-align: center;
+    }
+
+    .links ul {
+        align-items: center;
+    }
+
+    .navbar-collapse {
+        background-color: white;
+        padding: 20px;
+        border-radius: 10px;
+        margin-top: 15px;
+        box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+    }
+
+    .navbar-nav .nav-link {
+        color: #333 !important;
+    }
+
+    .navbar-nav {
+        align-items: center;
+    }
+
+    .nav-btn {
+        justify-content: center;
+    }
+}

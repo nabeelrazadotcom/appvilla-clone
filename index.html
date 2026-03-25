@@ -1,0 +1,414 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Appvilla - Creative Landing Page</title>
+  <link href="https://cdn.jsdelivr.net/npm/remixicon@4.9.0/fonts/remixicon.css" rel="stylesheet" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="./style/style.css">
+  <link rel="shortcut icon" type="image/x-icon" href="./images/favicon/favicon.svg" />
+
+</head>
+
+<body id="top">
+
+  <section id="hero" class="p-3">
+    <!-- The navbar has been updated with Bootstrap's responsive classes -->
+    <nav class="navbar navbar-expand-lg fixed-top p-3">
+      <div class="container">
+        <a class="navbar-brand" href="#">
+          <img src="./images/white-logo.svg" alt="Appvilla" width="160">
+        </a>
+        <!-- This button will toggle the navbar on mobile -->
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavAltMarkup"
+          aria-controls="navbarNavAltMarkup" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNavAltMarkup">
+          <div class="navbar-nav mx-auto">
+            <a class="nav-link text-white fw-medium" href="#">Home</a>
+            <a class="nav-link text-white fw-medium" href="#">Features</a>
+            <a class="nav-link text-white fw-medium" href="#">Overview</a>
+            <a class="nav-link text-white fw-medium" href="#">Pricing</a>
+            <a class="nav-link text-white fw-medium" href="#">Team</a>
+            <a class="nav-link text-white fw-medium" href="#">Blog</a>
+            <a class="nav-link text-white fw-medium" href="#">Contact</a>
+          </div>
+          <div class="nav-btn d-flex align-items-center gap-2">
+            <a href="login.html" class="login-btn btn btn-outline-light">Login</a>
+            <a href="login.html" class="signup-btn btn btn-dark">Sign Up</a>
+          </div>
+        </div>
+      </div>
+    </nav>
+
+    <div class="container hero-area">
+      <!-- The grid system is used here to make the layout responsive -->
+      <div class="row gy-5">
+        <div class="col-lg-5 col-md-12 col-12 d-flex justify-content-center justify-content-lg-start align-items-center">
+          <div class="hero-content d-flex flex-column justify-content-center align-items-start gap-4">
+            <h1 class="hero-heading text-capitalize">A powerful app for <br> your business.</h1>
+            <p>From open source to pro services, Piqes helps you to build, deploy, test, and monitor apps.</p>
+            <div class="ctr d-flex flex-wrap gap-3 justify-content-start align-items-center">
+              <button type="button" class="btn btn-outline-primary">
+                <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                  <path
+                    d="M16.52 12.46C16.508 11.8438 16.6682 11.2365 16.9827 10.7065C17.2972 10.1765 17.7534 9.74476 18.3 9.46C17.9558 8.98143 17.5063 8.5883 16.9862 8.31089C16.466 8.03349 15.8892 7.87923 15.3 7.86C14.03 7.76 12.65 8.6 12.14 8.6C11.63 8.6 10.37 7.9 9.40999 7.9C7.40999 7.9 5.29999 9.49 5.29999 12.66C5.30963 13.6481 5.48194 14.6279 5.80999 15.56C6.24999 16.84 7.89999 20.05 9.61999 20C10.52 20 11.16 19.36 12.33 19.36C13.5 19.36 14.05 20 15.06 20C16.79 20 18.29 17.05 18.72 15.74C18.0689 15.4737 17.5119 15.0195 17.1201 14.4353C16.7282 13.8511 16.5193 13.1634 16.52 12.46ZM14.52 6.59C14.8307 6.23965 15.065 5.82839 15.2079 5.38245C15.3508 4.93651 15.3992 4.46569 15.35 4C14.4163 4.10239 13.5539 4.54785 12.93 5.25C12.6074 5.58991 12.3583 5.99266 12.1983 6.43312C12.0383 6.87358 11.9708 7.34229 12 7.81C12.4842 7.82361 12.9646 7.71974 13.3999 7.50728C13.8353 7.29482 14.2127 6.98009 14.5 6.59H14.52Z"
+                    stroke-width="1.25" />
+                </svg>App Store</button>
+              <button type="button" class="btn play-store-btn btn-outline-primary">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" viewBox="0 0 24 24"
+                  id="play-store">
+                  <path stroke-linecap="round" stroke-linejoin="round"
+                    d="M4 3V21M4 3L16 14.6471M4 3L16 9.35294M4 21L16 14.6471M4 21L16 9.35294M16 14.6471L21 12L16 9.35294">
+                  </path>
+                </svg>Google Play</button>
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-7 col-md-12 col-12 d-flex justify-content-center align-items-center">
+          <div class="hero-img">
+            <!-- img-fluid class makes the image responsive -->
+            <img class="img-fluid" src="./images/phone.png" alt="">
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="features">
+    <div class="container features-area">
+      <div class="row justify-content-center">
+        <div class="col-lg-8 col-md-12 col-12 text-center">
+          <h5 class="text-uppercase">Features</h5>
+          <h2>Your Experience Gets Better And Better Over Time.</h2>
+          <p class="fs-6 text-secondary">There are many variations of passages of Lorem Ipsum available but the majority
+            have suffered alteration in some form.</p>
+        </div>
+      </div>
+
+      <div class="row justify-content-center g-4 mt-4">
+        <!-- The grid classes are used to make the cards responsive -->
+        <div class="col-lg-4 col-md-6 col-sm-12">
+          <div class="feature-card">
+            <div class="card-icon">
+              <i class="ri-upload-cloud-2-line"></i>
+            </div>
+            <h3>Push to Deploy</h3>
+            <p class="text-secondary">Deploying your application is as simple as a git push. We handle the rest, getting your code live in minutes.</p>
+          </div>
+        </div>
+        <div class="col-lg-4 col-md-6 col-sm-12">
+          <div class="feature-card">
+            <div class="card-icon">
+              <i class="ri-lock-2-line"></i>
+            </div>
+            <h3>SSL Certificates</h3>
+            <p class="text-secondary">Ensure your data is secure with free SSL certificates, providing encrypted connections for all your users.
+            </p>
+          </div>
+        </div>
+        <div class="col-lg-4 col-md-6 col-sm-12">
+          <div class="feature-card">
+            <div class="card-icon">
+              <i class="ri-loop-left-line"></i>
+            </div>
+            <h3>Simple Queues</h3>
+            <p class="text-secondary">Manage background jobs and asynchronous tasks with ease using our simple and powerful queueing system.</p>
+          </div>
+        </div>
+        <div class="col-lg-4 col-md-6 col-sm-12">
+            <div class="feature-card">
+              <div class="card-icon">
+                <i class="ri-shield-line"></i>
+              </div>
+              <h3>Advanced Security</h3>
+              <p class="text-secondary">Protect your application from threats with our advanced security features, including firewalls and DDoS mitigation.</p>
+            </div>
+          </div>
+          <div class="col-lg-4 col-md-6 col-sm-12">
+            <div class="feature-card">
+              <div class="card-icon">
+                <i class="ri-settings-4-line"></i>
+              </div>
+              <h3>Powerful API</h3>
+              <p class="text-secondary">Integrate with your existing tools and build custom solutions with our flexible and powerful API.
+              </p>
+            </div>
+          </div>
+          <div class="col-lg-4 col-md-6 col-sm-12">
+            <div class="feature-card">
+              <div class="card-icon">
+                <i class="ri-database-2-line"></i>
+              </div>
+              <h3>Database Backups</h3>
+              <p class="text-secondary">Never worry about data loss. We provide automatic, regular backups of your database to keep your information safe.</p>
+            </div>
+          </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="achievements">
+    <div class="container">
+      <div class="row justify-content-center">
+        <div class="col-lg-8 col-md-12 text-center">
+          <div class="achievements-content">
+            <h2>Trusted by developers from over 80 planets</h2>
+            <p>There are many variations of passages of Lorem Ipsum available, but the majority.</p>
+          </div>
+        </div>
+      </div>
+      <div class="row justify-content-center text-center">
+        <div class="col-lg-8 col-md-12">
+          <div class="row">
+            <div class="col-md-4 col-sm-12">
+              <div class="satisfaction">
+                <h3>100%</h3>
+                <p>Satisfaction</p>
+              </div>
+            </div>
+            <div class="col-md-4 col-sm-12">
+              <div class="happyusers">
+                <h3>120K</h3>
+                <p>Happy Users</p>
+              </div>
+            </div>
+            <div class="col-md-4 col-sm-12">
+              <div class="downloads">
+                <h3>125k+</h3>
+                <p>Downloads</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="pricing">
+    <div class="container">
+      <div class="row justify-content-center">
+        <div class="col-lg-8 col-md-12 text-center">
+          <div class="section-title">
+            <h3 class="text-uppercase mb-2">Pricing</h3>
+            <h2>Pricing Plan</h2>
+            <p class="text-secondary">There are many variations of passages of Lorem
+              Ipsum available, but the majority have suffered alteration in some form.</p>
+          </div>
+        </div>
+      </div>
+      <div class="row g-4">
+        <div class="col-lg-3 col-md-6 col-sm-12">
+          <div class="card h-100">
+            <div class="pricing-card-head d-flex flex-column gap-4">
+              <h3 class="fs-5 m-0 fs-6">Hobby</h3>
+              <p class="text-secondary m-0">All the basics for starting a new business</p>
+              <div class="d-flex align-items-end gap-1 mb-1">
+                <h2 class="fw-bold m-0">$12</h2>
+                <h4 class="mb-1 text-secondary">/mo</h4>
+              </div>
+              <button class="btn btn-primary">Buy Hobby</button>
+            </div>
+            <hr class="m-0">
+            <div class="pricing-card-footer">
+              <h4>What's Included</h4>
+              <ul class="list-unstyled d-flex flex-column gap-2 m-0">
+                <li class="text-secondary"><i class="ri-checkbox-circle-line"></i> Cras justo odio.</li>
+                <li class="text-secondary"><i class="ri-checkbox-circle-line"></i> Dapibus ac facilisis in.</li>
+                <li class="text-secondary"><i class="ri-checkbox-circle-line"></i> Morbi leo risus.</li>
+                <li class="text-secondary"><i class="ri-checkbox-circle-line"></i> Potenti felis, in cras ligula.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-3 col-md-6 col-sm-12">
+            <div class="card h-100">
+                <div class="pricing-card-head d-flex flex-column gap-4">
+                  <h3 class="fs-5 m-0 fs-6">Freelancer</h3>
+                  <p class="text-secondary m-0">All the basics for starting a new business</p>
+                  <div class="d-flex align-items-end gap-1 mb-1">
+                    <h2 class="fw-bold m-0">$24</h2>
+                    <h4 class="mb-1 text-secondary">/mo</h4>
+                  </div>
+                  <button class="btn btn-primary">Buy Freelancer</button>
+                </div>
+                <hr class="m-0">
+                <div class="pricing-card-footer">
+                  <h4>What's Included</h4>
+                  <ul class="list-unstyled d-flex flex-column gap-2 m-0">
+                    <li class="text-secondary"><i class="ri-checkbox-circle-line"></i> Cras justo odio.</li>
+                    <li class="text-secondary"><i class="ri-checkbox-circle-line"></i> Dapibus ac facilisis in.</li>
+                    <li class="text-secondary"><i class="ri-checkbox-circle-line"></i> Morbi leo risus.</li>
+                    <li class="text-secondary"><i class="ri-checkbox-circle-line"></i> Potenti felis, in cras ligula.</li>
+                  </ul>
+                </div>
+    
+              </div>
+        </div>
+        <div class="col-lg-3 col-md-6 col-sm-12">
+            <div class="card h-100">
+                <div class="pricing-card-head d-flex flex-column gap-4">
+                  <h3 class="fs-5 m-0 fs-6">Startup</h3>
+                  <p class="text-secondary m-0">All the basics for starting a new business</p>
+                  <div class="d-flex align-items-end gap-1 mb-1">
+                    <h2 class="fw-bold m-0">$32</h2>
+                    <h4 class="mb-1 text-secondary">/mo</h4>
+                  </div>
+                  <button class="btn btn-primary">Buy Startup</button>
+                </div>
+                <hr class="m-0">
+                <div class="pricing-card-footer">
+                  <h4>What's Included</h4>
+                  <ul class="list-unstyled d-flex flex-column gap-2 m-0">
+                    <li class="text-secondary"><i class="ri-checkbox-circle-line"></i> Cras justo odio.</li>
+                    <li class="text-secondary"><i class="ri-checkbox-circle-line"></i> Dapibus ac facilisis in.</li>
+                    <li class="text-secondary"><i class="ri-checkbox-circle-line"></i> Morbi leo risus.</li>
+                    <li class="text-secondary"><i class="ri-checkbox-circle-line"></i> Potenti felis, in cras ligula.</li>
+                  </ul>
+                </div>
+    
+              </div>
+        </div>
+        <div class="col-lg-3 col-md-6 col-sm-12">
+            <div class="card h-100">
+                <div class="pricing-card-head d-flex flex-column gap-4">
+                  <h3 class="fs-5 m-0 fs-6">Enterprise</h3>
+                  <p class="text-secondary m-0">All the basics for starting a new business</p>
+                  <div class="d-flex align-items-end gap-1 mb-1">
+                    <h2 class="fw-bold m-0">$48</h2>
+                    <h4 class="mb-1 text-secondary">/mo</h4>
+                  </div>
+                  <button class="btn btn-primary">Buy Enterprise</button>
+                </div>
+                <hr class="m-0">
+                <div class="pricing-card-footer">
+                  <h4>What's Included</h4>
+                  <ul class="list-unstyled d-flex flex-column gap-2 m-0">
+                    <li class="text-secondary"><i class="ri-checkbox-circle-line"></i> Cras justo odio.</li>
+                    <li class="text-secondary"><i class="ri-checkbox-circle-line"></i> Dapibus ac facilisis in.</li>
+                    <li class="text-secondary"><i class="ri-checkbox-circle-line"></i> Morbi leo risus.</li>
+                    <li class="text-secondary"><i class="ri-checkbox-circle-line"></i> Potenti felis, in cras ligula.</li>
+                  </ul>
+                </div>
+              </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="purchase">
+    <div class="container">
+      <div class="row justify-content-center">
+        <div class="col-lg-8 col-md-12 col-12 text-center">
+          <div class="purchase-content">
+            <h2>You are using free Lite Version of Appvilla</h2>
+            <p>Please, purchase full version of the template to get all pages, features and commercial license.</p>
+            <button class="btn">Purchase Now</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="footer">
+    <div class="container">
+      <div class="row gy-5">
+        <div class="col-lg-4 col-md-12">
+          <div class="credits d-flex flex-column gap-4">
+            <img src="./images/footer-logo.svg" alt="footer-logo-white" style="width: 11rem;">
+            <p class="m-0">Making the world a better place through constructing elegant hierarchies.</p>
+            <div class="handles d-flex gap-3">
+              <a href="#"><i class="ri-facebook-fill"></i></a>
+              <a href="#"><i class="ri-twitter-fill"></i></a>
+              <a href="#"><i class="ri-instagram-line"></i></a>
+              <a href="#"><i class="ri-linkedin-box-fill"></i></a>
+              <a href="#"><i class="ri-youtube-fill"></i></a>
+              <a href="#"><i class="ri-pinterest-fill"></i></a>
+            </div>
+            <div class="owner d-flex flex-column gap-0">
+              <p class="m-0">Designed and Developed by <a href="#">Rana</a>.</p>
+              <p class="m-0">Distributed by <a href="#">RaoSaab</a></p>
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-8 col-md-12">
+          <div class="row">
+            <div class="col-md-3 col-12">
+              <div class="links">
+                <h3>Solution</h3>
+                <ul class="list-unstyled">
+                  <li><a href="#">Marketing</a></li>
+                  <li><a href="#">Analytics</a></li>
+                  <li><a href="#">Commerce</a></li>
+                  <li><a href="#">Insights</a></li>
+                  <li><a href="#">Promotion</a></li>
+                </ul>
+              </div>
+            </div>
+            <div class="col-md-3 col-12">
+              <div class="links">
+                <h3>Support</h3>
+                <ul class="list-unstyled">
+                  <li><a href="#">Pricing</a></li>
+                  <li><a href="#">Documentation</a></li>
+                  <li><a href="#">Guides</a></li>
+                  <li><a href="#">API Status</a></li>
+                  <li><a href="#">Live Support</a></li>
+                </ul>
+              </div>
+            </div>
+            <div class="col-md-3 col-12">
+              <div class="links">
+                <h3>Company</h3>
+                <ul class="list-unstyled">
+                  <li><a href="#">About Us</a></li>
+                  <li><a href="#">Our Blog</a></li>
+                  <li><a href="#">Jobs</a></li>
+                  <li><a href="#">Press</a></li>
+                  <li><a href="#">Contact Us</a></li>
+                </ul>
+              </div>
+            </div>
+            <div class="col-md-3 col-12">
+                <div class="links">
+                  <h3>Legal</h3>
+                  <ul class="list-unstyled">
+                    <li><a href="#">Terms & Conditions</a></li>
+                    <li><a href="#">Privacy Policy</a></li>
+                    <li><a href="#">Catering Services</a></li>
+                    <li><a href="#">Customer Relations</a></li>
+                    <li><a href="#">Innovation</a></li>
+                  </ul>
+                </div>
+              </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="scrolltotop">
+    <a href="#top" class="scroll-btn">
+      <i class="ri-arrow-up-s-line"></i>
+    </a>
+  </div>
+
+  <!-- Bootstrap's JavaScript is required for the navbar toggler and other components -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script>
+    const navEl = document.querySelector('.navbar');
+
+    window.addEventListener('scroll', () => {
+      if (window.scrollY > 50) {
+        navEl.classList.add('navbar-scrolled');
+      } else {
+        navEl.classList.remove('navbar-scrolled');
+      }
+    });
+  </script>
+</body>
+
+</html>
